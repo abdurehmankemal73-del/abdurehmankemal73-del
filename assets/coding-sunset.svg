@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" role="img" aria-label="A website and its code side by side in front of a sunset">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17102e"/><stop offset=".6" stop-color="#4b1d5c"/><stop offset="1" stop-color="#b3445c"/></linearGradient>
+<linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd166"/><stop offset="1" stop-color="#ff6b4a"/></linearGradient>
+<clipPath id="c"><rect width="1000" height="400" rx="16"/></clipPath></defs>
+<style>
+.sun{animation:rise 6s ease-in-out infinite alternate}
+@keyframes rise{from{transform:translateY(26px)}to{transform:translateY(-6px)}}
+.star{animation:tw 3s ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.25}to{opacity:.9}}
+.l{transform-box:fill-box;transform-origin:left;animation:ty 9s linear infinite both}
+@keyframes ty{0%{transform:scaleX(0)}6%,92%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+.b{animation:in 9s ease-out infinite both}
+@keyframes in{0%{opacity:0;transform:translateY(10px)}7%,92%{opacity:1;transform:none}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.sun,.star,.l,.b{animation:none}}
+</style><g clip-path="url(#c)"><rect width="1000" height="400" fill="url(#sky)"/>
+<circle class="star" cx="251" cy="85" r="1" fill="#fff" style="animation-delay:-2.2s"/>
+<circle class="star" cx="500" cy="47" r="1" fill="#fff" style="animation-delay:-0.2s"/>
+<circle class="star" cx="421" cy="148" r="1.3" fill="#fff" style="animation-delay:-2.4s"/>
+<circle class="star" cx="793" cy="23" r="1" fill="#fff" style="animation-delay:-1.6s"/>
+<circle class="star" cx="378" cy="78" r="1" fill="#fff" style="animation-delay:-2.5s"/>
+<circle class="star" cx="278" cy="62" r="1" fill="#fff" style="animation-delay:-2.5s"/>
+<circle class="star" cx="836" cy="74" r="1.3" fill="#fff" style="animation-delay:-0.6s"/>
+<circle class="star" cx="327" cy="82" r="1.8" fill="#fff" style="animation-delay:-2.6s"/>
+<circle class="star" cx="885" cy="103" r="1" fill="#fff" style="animation-delay:-2.5s"/>
+<circle class="star" cx="355" cy="107" r="1.8" fill="#fff" style="animation-delay:-0.7s"/>
+<circle class="star" cx="263" cy="129" r="1.3" fill="#fff" style="animation-delay:-0.3s"/>
+<circle class="star" cx="967" cy="148" r="1.3" fill="#fff" style="animation-delay:-0.0s"/>
+<circle class="star" cx="308" cy="154" r="1.8" fill="#fff" style="animation-delay:-2.6s"/>
+<circle class="star" cx="878" cy="138" r="1" fill="#fff" style="animation-delay:-1.2s"/>
+<circle class="sun" cx="500" cy="250" r="150" fill="url(#sun)"/>
+<path d="M0 320 Q160 262 330 312 T680 300 T1000 318 V400 H0Z" fill="#2a1440"/><path d="M0 356 Q220 316 460 350 T1000 344 V400 H0Z" fill="#1a0d2b"/>
+<rect x="70" y="62" width="410" height="276" rx="12" fill="#f7f4fb"/><path d="M70 74a12 12 0 0 1 12-12h386a12 12 0 0 1 12 12v22H70z" fill="#ddd5ea"/>
+<circle cx="90" cy="79" r="5" fill="#ff5f57"/>
+<circle cx="108" cy="79" r="5" fill="#febc2e"/>
+<circle cx="126" cy="79" r="5" fill="#28c840"/>
+<rect x="148" y="71" width="300" height="16" rx="8" fill="#fff"/><text x="162" y="83" font-family="monospace" font-size="11" fill="#6b5b85">b4sunset.smarterp.space</text>
+<g class="b" style="animation-delay:0.3s"><rect x="90" y="112" width="370" height="76" rx="8" fill="#7a2a7c"/><rect x="106" y="130" width="150" height="12" rx="6" fill="#fff"/><rect x="106" y="150" width="104" height="8" rx="4" fill="#d9b3da"/><rect x="106" y="166" width="58" height="13" rx="6.5" fill="#ffd166"/><circle cx="410" cy="150" r="24" fill="url(#sun)"/></g>
+<g class="b" style="animation-delay:1.2s"><rect x="90" y="204" width="116" height="112" rx="8" fill="#fff" stroke="#e4dcef"/><rect x="98" y="212" width="100" height="50" rx="5" fill="#ffb27a"/><rect x="98" y="272" width="80" height="8" rx="4" fill="#5b4a75"/><rect x="98" y="288" width="58" height="7" rx="3.5" fill="#c4b8d6"/></g>
+<g class="b" style="animation-delay:1.8s"><rect x="217" y="204" width="116" height="112" rx="8" fill="#fff" stroke="#e4dcef"/><rect x="225" y="212" width="100" height="50" rx="5" fill="#8fd0c8"/><rect x="225" y="272" width="80" height="8" rx="4" fill="#5b4a75"/><rect x="225" y="288" width="58" height="7" rx="3.5" fill="#c4b8d6"/></g>
+<g class="b" style="animation-delay:2.4s"><rect x="344" y="204" width="116" height="112" rx="8" fill="#fff" stroke="#e4dcef"/><rect x="352" y="212" width="100" height="50" rx="5" fill="#c9a5e8"/><rect x="352" y="272" width="80" height="8" rx="4" fill="#5b4a75"/><rect x="352" y="288" width="58" height="7" rx="3.5" fill="#c4b8d6"/></g>
+<rect x="520" y="62" width="410" height="276" rx="12" fill="#12101f"/><path d="M520 74a12 12 0 0 1 12-12h386a12 12 0 0 1 12 12v22H520z" fill="#241f3a"/>
+<circle cx="540" cy="79" r="5" fill="#ff5f57"/>
+<circle cx="558" cy="79" r="5" fill="#febc2e"/>
+<circle cx="576" cy="79" r="5" fill="#28c840"/>
+<text x="546" y="120" text-anchor="end" font-family="monospace" font-size="10" fill="#5d5680">1</text>
+<g class="l" style="animation-delay:0.20s"><rect x="560" y="112" width="48" height="8" rx="4" fill="#c792ea"/><rect x="617" y="112" width="92" height="8" rx="4" fill="#ffd166"/><rect x="718" y="112" width="20" height="8" rx="4" fill="#dcd7f0"/></g>
+<text x="546" y="140" text-anchor="end" font-family="monospace" font-size="10" fill="#5d5680">2</text>
+<g class="l" style="animation-delay:0.55s"><rect x="582" y="132" width="60" height="8" rx="4" fill="#5ad4c5"/><rect x="651" y="132" width="120" height="8" rx="4" fill="#dcd7f0"/></g>
+<text x="546" y="160" text-anchor="end" font-family="monospace" font-size="10" fill="#5d5680">3</text>
+<g class="l" style="animation-delay:0.90s"><rect x="582" y="152" width="44" height="8" rx="4" fill="#5ad4c5"/><rect x="635" y="152" width="86" height="8" rx="4" fill="#ffd166"/><rect x="730" y="152" width="40" height="8" rx="4" fill="#dcd7f0"/></g>
+<text x="546" y="180" text-anchor="end" font-family="monospace" font-size="10" fill="#5d5680">4</text>
+<g class="l" style="animation-delay:1.25s"><rect x="582" y="172" width="70" height="8" rx="4" fill="#c792ea"/><rect x="661" y="172" width="56" height="8" rx="4" fill="#dcd7f0"/></g>
+<text x="546" y="200" text-anchor="end" font-family="monospace" font-size="10" fill="#5d5680">5</text>
+<g class="l" style="animation-delay:1.60s"><rect x="604" y="192" width="92" height="8" rx="4" fill="#5ad4c5"/><rect x="705" y="192" width="64" height="8" rx="4" fill="#ffd166"/></g>
+<text x="546" y="220" text-anchor="end" font-family="monospace" font-size="10" fill="#5d5680">6</text>
+<g class="l" style="animation-delay:1.95s"><rect x="604" y="212" width="54" height="8" rx="4" fill="#5ad4c5"/><rect x="667" y="212" width="130" height="8" rx="4" fill="#dcd7f0"/></g>
+<text x="546" y="240" text-anchor="end" font-family="monospace" font-size="10" fill="#5d5680">7</text>
+<g class="l" style="animation-delay:2.30s"><rect x="604" y="232" width="110" height="8" rx="4" fill="#ffd166"/></g>
+<text x="546" y="260" text-anchor="end" font-family="monospace" font-size="10" fill="#5d5680">8</text>
+<g class="l" style="animation-delay:2.65s"><rect x="582" y="252" width="24" height="8" rx="4" fill="#dcd7f0"/></g>
+<text x="546" y="280" text-anchor="end" font-family="monospace" font-size="10" fill="#5d5680">9</text>
+<text x="546" y="300" text-anchor="end" font-family="monospace" font-size="10" fill="#5d5680">10</text>
+<g class="l" style="animation-delay:3.35s"><rect x="560" y="292" width="150" height="8" rx="4" fill="#7f77a0"/></g>
+<text x="546" y="320" text-anchor="end" font-family="monospace" font-size="10" fill="#5d5680">11</text>
+<g class="l" style="animation-delay:3.70s"><rect x="560" y="312" width="56" height="8" rx="4" fill="#c792ea"/><rect x="625" y="312" width="110" height="8" rx="4" fill="#5ad4c5"/><rect x="744" y="312" width="36" height="8" rx="4" fill="#dcd7f0"/></g>
+</g></svg>

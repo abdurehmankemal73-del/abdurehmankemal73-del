@@ -48,7 +48,14 @@ const AbdurehmanKemal = {
         "Business Management Systems",
         "Installable Web Apps (PWA)"
     ],
-    projects: ["B4sunsetAcademy", "THE KICK", "Amano Suq", "HUDA"],
+    projects: [
+        "B4sunsetAcademy",
+        "THE KICK",
+        "JJUTEXA Student Registration",
+        "JJU Cafe Attendance",
+        "Amano Suq",
+        "HUDA"
+    ],
     community: "Tech Leader @ JJUTEXA",
     content: "Educator on YouTube (9K+ subscribers)",
     languages: {
@@ -150,6 +157,8 @@ Docker, Coolify and Vercel, from my computer to a live domain
 | --- | --- |
 | [**B4sunsetAcademy**](https://b4sunset.smarterp.space) | Online learning site with practical courses, verified instructors, certificates and local payments |
 | [**THE KICK**](https://kick.smarterp.space) | Website and member portal for the ITF Taekwon-Do club at Jigjiga University, with registration, schedule, news and student login |
+| [**JJUTEXA Student Registration**](https://jjutexa.vercel.app/) | Course registration site for the technology club at Jigjiga University, with six courses to choose from and an admin login |
+| [**JJU Cafe Attendance**](https://jjucafeattendance.vercel.app/) | Staff attendance system for the Jigjiga University cafe that shows who is in, late or absent, in English and Amharic |
 | **Amano Suq** 🔒 | Grocery inventory and business system for stock, purchases, sales, expiry dates and reports, in English and Afaan Oromo |
 | **HUDA** 🔒 | Exam practice platform for Ethiopian students in the Natural Science and Social Science streams |
 

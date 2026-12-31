@@ -49,6 +49,7 @@ const AbdurehmanKemal = {
         "Installable Web Apps (PWA)"
     ],
     projects: ["B4sunsetAcademy", "THE KICK", "Amano Suq", "HUDA"],
+    community: "Tech Leader @ JJUTEXA (1.5K+ members)",
     languages: {
         native: ["Afaan Oromo"],
         fluent: ["English", "Amharic"],

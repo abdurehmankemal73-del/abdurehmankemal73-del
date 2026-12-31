@@ -176,6 +176,21 @@ Docker, Coolify and Vercel, from my computer to a live domain
 
 </div>
 
+## 🎙️ Content & Socials
+
+<div align="center">
+
+**I teach students in Afaan Oromo on YouTube, from school level to university**
+
+<a href="https://www.youtube.com/@Dita-o5d"><img alt="YouTube: 9K+ subscribers" src="https://img.shields.io/badge/YouTube-9K%2B_Subscribers-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+
+**Follow my channels on Telegram**
+
+<a href="https://t.me/b4_sunset"><img alt="B4sunset on Telegram" src="https://img.shields.io/badge/B4sunset-Join_Channel-FF8C00?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+<a href="https://t.me/jju_texa"><img alt="JJUTEXA on Telegram" src="https://img.shields.io/badge/JJUTEXA-Join_Channel-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+
+</div>
+
 ## ✨ What Makes Me Different
 
 - 🌅 **Founder Mindset** - I build my own products, so I think about the business as well as the code

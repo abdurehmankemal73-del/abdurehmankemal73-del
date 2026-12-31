@@ -9,11 +9,14 @@
 <br /><br />
 
 <a href="mailto:abdurehmankemal73@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://t.me/Abdi_oro_tech_12"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/abdurehman-kemal-2b2a5842a"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
 <a href="https://b4sunset.smarterp.space"><img alt="B4sunsetAcademy" src="https://img.shields.io/badge/B4sunsetAcademy-AA00AA?style=for-the-badge" /></a>
 <a href="https://kick.smarterp.space"><img alt="The Kick" src="https://img.shields.io/badge/The_Kick-009999?style=for-the-badge" /></a>
 
 <img alt="Founder: B4sunset" src="https://img.shields.io/badge/Founder-B4sunset-FF8C00?style=for-the-badge" />
 <img alt="Role: Full-Stack" src="https://img.shields.io/badge/Role-Full--Stack-44cc11?style=for-the-badge" />
+<img alt="Experience: 3+ years" src="https://img.shields.io/badge/Experience-3%2B_Years-8A2BE2?style=for-the-badge" />
 <img alt="Status: Open to work" src="https://img.shields.io/badge/Status-Open_to_work-007ec6?style=for-the-badge" />
 
 <img alt="Profile views" src="https://komarev.com/ghpvc/?username=abdurehmankemal73-del&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS" />
@@ -38,13 +41,20 @@ const AbdurehmanKemal = {
     title: "Senior Full-Stack Developer",
     currentRole: "Founder @ B4sunset",
     location: "Addis Ababa, Ethiopia 🇪🇹",
+    experience: "3+ Years",
     specialization: [
         "Full-Stack Web Development",
         "E-Learning Platforms",
         "Business Management Systems",
         "Installable Web Apps (PWA)"
     ],
-    liveProjects: ["B4sunsetAcademy", "THE KICK"],
+    projects: ["B4sunsetAcademy", "THE KICK", "Amano Suq", "HUDA"],
+    languages: {
+        native: ["Afaan Oromo"],
+        fluent: ["English", "Amharic"],
+        intermediate: ["Arabic"],
+        learning: ["Somali"]
+    },
     motto: "Innovate Today. Achieve Before Sunset 🌅"
 };
 ```
@@ -132,12 +142,30 @@ Docker, Coolify and Vercel, from my computer to a live domain
 
 </div>
 
-## 🌍 Live Projects
+## 💻 Projects
 
 | Project | What it does |
 | --- | --- |
 | [**B4sunsetAcademy**](https://b4sunset.smarterp.space) | Online learning site with practical courses, verified instructors, certificates and local payments |
 | [**THE KICK**](https://kick.smarterp.space) | Website and member portal for the ITF Taekwon-Do club at Jigjiga University, with registration, schedule, news and student login |
+| **Amano Suq** 🔒 | Grocery inventory and business system for stock, purchases, sales, expiry dates and reports, in English and Afaan Oromo |
+| **HUDA** 🔒 | Exam practice platform for Ethiopian students in the Natural Science and Social Science streams |
+
+🔒 The code for these two is private. Ask me and I can tell you more.
+
+## 🗣️ Languages
+
+<div align="center">
+
+| Language | Level | Proficiency |
+| --- | --- | --- |
+| **Afaan Oromo** | Native | <img alt="100%" src="https://img.shields.io/badge/Native-100%25-44cc11" /> |
+| **English** | Fluent | <img alt="95%" src="https://img.shields.io/badge/Fluent-95%25-44cc11" /> |
+| **Amharic** | Fluent | <img alt="95%" src="https://img.shields.io/badge/Fluent-95%25-44cc11" /> |
+| **Arabic** | Intermediate | <img alt="75%" src="https://img.shields.io/badge/Intermediate-75%25-dfb317" /> |
+| **Somali** | Learning | <img alt="45%" src="https://img.shields.io/badge/Learning-45%25-fe7d37" /> |
+
+</div>
 
 ## 📊 GitHub Analytics
 
@@ -151,7 +179,8 @@ Docker, Coolify and Vercel, from my computer to a live domain
 
 - 🌅 **Founder Mindset** - I build my own products, so I think about the business as well as the code
 - 🧩 **End to End** - I handle the design, the API, the database and the deployment
-- 🇪🇹 **Made for Local Users** - Local payment methods and apps in English and Afaan Oromoo
+- 🇪🇹 **Made for Local Users** - Local payment methods and apps in English and Afaan Oromo
+- 🗣️ **Multilingual** - I speak five languages, so I can work with many kinds of clients
 - 🔒 **Security in Mind** - Hashed passwords, user roles and permission checks on the server
 - 🤖 **AI-Assisted** - I use modern AI tools to build faster
 
@@ -173,9 +202,10 @@ Docker, Coolify and Vercel, from my computer to a live domain
 
 ### 📫 Reach Out
 
-Do you need a developer for your project, or want to talk about an idea? Send me an email.
+Do you need a developer for your project, or want to talk about an idea? Send me an email or a Telegram message.
 
 <a href="mailto:abdurehmankemal73@gmail.com"><img alt="Say Hi" src="https://img.shields.io/badge/Say_Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://t.me/Abdi_oro_tech_12"><img alt="Message me on Telegram" src="https://img.shields.io/badge/Message_Me-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" /></a>
 
 <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:AA00AA,100:FF8C00&height=120&section=footer" />
 
